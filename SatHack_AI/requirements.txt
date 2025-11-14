@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+tensorflow
+numpy
+pillow
+joblib
+python-multipart
+firebase-admin
+pandas
+scikit-learn

@@ -1,0 +1,27 @@
+{
+  "name": "sathack_backend",
+  "version": "1.0.0",
+  "type": "module",
+
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lokith007/SatHack_Backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Lokith007/SatHack_Backend/issues"
+  },
+  "homepage": "https://github.com/Lokith007/SatHack_Backend#readme",
+  "dependencies": {
+    "apollo-server": "^3.13.0",
+    "firebase-admin": "^13.6.0",
+    "graphql": "^16.12.0"
+  },
+  "description": ""
+}
